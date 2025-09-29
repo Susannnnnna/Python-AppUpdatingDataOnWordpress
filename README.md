@@ -1,2 +1,2 @@
 # Python-AppUpdatingDataOnWordpress
-App publishing data on WordPress and generating prompts on ChatGPT. 
+Project available [here](https://github.com/FooodMoood/python-app_updating_web_data). 
